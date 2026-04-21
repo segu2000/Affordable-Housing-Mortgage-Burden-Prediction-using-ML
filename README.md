@@ -1,7 +1,5 @@
 # Affordable-Housing-Mortgage-Burden-Prediction-using-ML
 
-# Affordable Housing Analysis
-
 This project analyzes housing affordability in Manhattan, Kansas using American Community Survey and Kansas housing-needs data, with a logistic regression model to predict whether mortgage burden exceeds 30% of household income. It is a data science project focused on cleaning, feature engineering, exploratory analysis, and binary classification. 
 
 ## Project Overview
