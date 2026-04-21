@@ -8,7 +8,7 @@ Affordable housing is the core theme of the project, with emphasis on identifyin
 
 ## What This Project Does
 
-- Cleans and merges housing and economic datasets into a single analysis-ready table. [
+- Cleans and merges housing and economic datasets into a single analysis-ready table. 
 - Handles missing values, duplicate rows, and datatype conversion for modeling. 
 - Engineers a target variable called `percentageofmortgage` based on SMOCAPI values.
 - Builds a logistic regression model to classify whether mortgage burden is above or below 30%. 
